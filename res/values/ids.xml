@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="id" name="badge" />
+    <item type="id" name="create" />
+    <item type="id" name="history" />
+    <item type="id" name="launch" />
+    <item type="id" name="modes" />
+    <item type="id" name="more" />
+    <item type="id" name="news" />
+    <item type="id" name="quick" />
+    <item type="id" name="vision" />
+    <item type="id" name="voice" />
+    <item type="id" name="wordmark" />
+</resources>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><title>SK NEXORA</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data: blob:; worker-src 'self' blob:; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<meta name="theme-color" content="#000000"><link rel="stylesheet" href="style.css">
+</head><body>
+<main id="screen">
+<div id="sky"></div>
+<header id="bar"><button data-go="drawer" title="Menu"></button>
+<button id="chooser" data-go="modes"><strong>SK NEXORA</strong><span id="badge"></span></button>
+<button data-go="new" title="New chat"></button></header>
+<section id="room">
+<div id="welcome"><img id="mark" src="logo.webp" alt="SK NEXORA">
+<h1 id="salute"></h1><div class="slogan">INTELLIGENCE. EVOLVED.</div>
+<button id="setup" data-go="models"></button></div>
+<div id="log" hidden></div>
+</section>
+<footer><div class="compose">
+<div id="files"></div><textarea id="input" placeholder="Ask anything…" rows="1" maxlength="24000" autocapitalize="sentences" spellcheck="true" autocorrect="on" aria-label="Message"></textarea>
+<div id="tools"><button data-go="plus" title="Attach or use a tool"></button><button data-go="web" title="Online search"></button><button data-go="temporary" title="Temporary chat"></button><span class="push"></span><button data-go="mic" title="Voice input"></button><button data-go="send" id="send" title="Send"></button></div>
+</div><div id="foot"></div></footer></main>
+<div id="shade" hidden></div><aside id="drawer" hidden></aside>
+<section id="sheet" role="dialog" aria-modal="true" hidden></section>
+<div id="snack" role="status" hidden></div>
+<script src="icons.js"></script><script src="vendor/marked.min.js"></script><script src="vendor/purify.min.js"></script><script src="vendor/index.js"></script>
+<script src="work.js"></script><script src="app.js"></script><script src="panel.js"></script><script src="chat.js"></script>
+</body></html>

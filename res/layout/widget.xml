@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/launch" android:background="@drawable/panel" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <ImageView android:id="@id/badge" android:layout_width="46.0dip" android:layout_height="46.0dip" android:src="@drawable/nexora" android:contentDescription="Open SK NEXORA" />
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ffffffff" android:id="@id/wordmark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="  SK NEXORA" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/quick" android:layout_width="fill_parent" android:layout_height="40.0dip">
+        <TextView android:id="@id/create" android:text="＋ Chat" style="@style/Action" />
+        <TextView android:id="@id/voice" android:text="Voice" style="@style/Action" />
+        <TextView android:id="@id/vision" android:text="Vision" style="@style/Action" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/more" android:layout_width="fill_parent" android:layout_height="40.0dip">
+        <TextView android:id="@id/news" android:text="News" style="@style/Action" />
+        <TextView android:id="@id/history" android:text="History" style="@style/Action" />
+        <TextView android:id="@id/modes" android:text="Modes" style="@style/Action" />
+    </LinearLayout>
+</LinearLayout>

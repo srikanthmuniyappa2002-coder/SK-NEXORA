@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <public type="drawable" name="panel" id="0x7f010001" />
+    <public type="drawable" name="splash" id="0x7f010002" />
+    <public type="drawable" name="nexora" id="0x7f010000" />
+    <public type="id" name="badge" id="0x7f020000" />
+    <public type="id" name="create" id="0x7f020001" />
+    <public type="id" name="history" id="0x7f020002" />
+    <public type="id" name="launch" id="0x7f020003" />
+    <public type="id" name="modes" id="0x7f020004" />
+    <public type="id" name="more" id="0x7f020005" />
+    <public type="id" name="news" id="0x7f020006" />
+    <public type="id" name="quick" id="0x7f020007" />
+    <public type="id" name="vision" id="0x7f020008" />
+    <public type="id" name="voice" id="0x7f020009" />
+    <public type="id" name="wordmark" id="0x7f02000a" />
+    <public type="layout" name="widget" id="0x7f030000" />
+    <public type="style" name="Action" id="0x7f040000" />
+    <public type="style" name="App" id="0x7f040001" />
+    <public type="xml" name="widget" id="0x7f050000" />
+</resources>
