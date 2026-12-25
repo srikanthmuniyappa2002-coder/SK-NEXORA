@@ -1,5 +1,50 @@
 # **SK NEXORA** for Android
 
+# SK NEXORA
+
+**Your Personal AI. Your Privacy. Your World.**
+
+SK NEXORA is a personal AI assistant designed to bring intelligent assistance, creativity and productivity together in a premium dark-themed Android application.
+
+## Vision
+
+To create a powerful, accessible and privacy-focused personal AI experience with offline capabilities.
+
+## Planned Features
+
+- Offline AI conversations
+- English and Kannada quote generation
+- Intelligent brainstorming
+- Educational assistance
+- Image and PDF attachments
+- Mathematical calculations
+- Automatic spelling correction
+- Current affairs and news assistance with internet access
+- Multiple AI performance modes
+- Chat sharing and management
+- Chat backup and restore
+- In-app security
+- Home screen widget
+- Premium AMOLED dark interface
+
+## Platform
+
+Android
+
+## Developer
+
+**SRIKANTH DESIGNS**
+
+Part of the SK App Ecosystem.
+
+## Project Status
+
+Under active development and continuous improvement.
+
+---
+
+**SK NEXORA — Intelligence Beyond Boundaries.**
+
 This is the v1.1 build project for the single Android application `com.sk.nexora`, version code 2. Lite is embedded in the APK. No development tools are needed to install the finished APK. The accompanying quick-start guide covers installation, models and backup.
 
 ## Rebuilding on Linux
